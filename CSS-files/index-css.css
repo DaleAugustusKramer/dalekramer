@@ -24,7 +24,7 @@ body {
   text-align: center;
   border: 42px solid black;
   padding: 16px;
-  border-image: url("\border.png") 55 stretch;
+  border-image: url("border.png") 55 stretch;
 }
 #aboutmeimage{
   width: 33%;
@@ -38,6 +38,6 @@ body {
   position:relative;
   border: 42px solid black;
   padding: 16px;
-  border-image: url("\border.png") 55 stretch;
+  border-image: url("border.png") 55 stretch;
   text-align: center;
 }
